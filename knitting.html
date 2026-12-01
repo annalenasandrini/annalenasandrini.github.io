@@ -1,229 +1,295 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>knitting | youfoundme!</title>
-    <link rel="icon" type="image/png" href="favicon.png" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-     <header>
-      <p>
-        HI I'm Anna Lena. Studying @ mome at the moment! 
-      
-      </p>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="index.html#websites">Websites</a></li>
-          <li><a href="index.html#visuals">Visuals</a></li>
-          <li><a href="knitting.html">Knitting</a></li>
-        </ul>
-      </nav>
 
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>knitting | youfoundme!</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
 
-    <main>
-      <section>
-    <div class="projects">
+<body>
+  <header>
+    <p>
+      HI I'm Anna Lena. Studying @ mome at the moment!
+
+    </p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#websites">Websites</a></li>
+        <li><a href="index.html#visuals">Visuals</a></li>
+        <li><a href="knitting.html">Knitting</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section>
+      <div class="projects">
         <section id="projects">
           <h2>my projects</h2>
-          
+
         </section>
       </div>
-    <button onclick="filterItems('all')">All</button>
- 
-    <button onclick="filterItems('knits')">knits</button>
- 
-    <button onclick="filterItems('crochet')">crochet</button>
+      <button onclick="filterItems('all')">All</button>
 
- 
-    <div class="gallery">
+      <button onclick="filterItems('knits')">knits</button>
 
-      <div id="card1" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-      <img src="aktuell.png" alt="beanie on knitting needles" />
-      <p>current WIP</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/the-brioche-beanie" target="_blank" rel="noopener noreferrer">the brioche beanie</a>
-    </div>
-  </div>
-</div>
- 
-          <div id="card2" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="aktuellreverse.png" alt="same beanie on knitting needles, but inside out" />
-      <p>current WIP reversed</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/the-brioche-beanie" target="_blank" rel="noopener noreferrer">the brioche beanie</a>
-    </div>
-  </div>
-</div>
- 
-          <div id="card3" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="cardi.png" alt="green cardigan with dark lilac contrast stitching"/>
-      <p>crochet cardi</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/deimas-crochet-cardi" target="_blank" rel="noopener noreferrer">deima's crochet cardi</a>
-    </div>
-  </div>
-</div>
+      <button onclick="filterItems('crochet')">crochet</button>
 
-         <div id="card4" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="sophie.png" alt="yellow sophie scarf" />
-      <p>sophie scarf #2</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/sophie-scarf-2" target="_blank" rel="noopener noreferrer">Sophie scarf</a>
-    </div>
-  </div>
-</div>
+
+      <div class="gallery">
+
+        <div id="card1" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="aktuell.png" alt="beanie on knitting needles" />
+              <p>current WIP</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/the-brioche-beanie" target="_blank" rel="noopener noreferrer">the brioche
+                beanie</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card2" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="aktuellreverse.png" alt="same beanie on knitting needles, but inside out" />
+              <p>current WIP reversed</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/the-brioche-beanie" target="_blank" rel="noopener noreferrer">the brioche
+                beanie</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card3" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="cardi.png" alt="green cardigan with dark lilac contrast stitching" />
+              <p>crochet cardi</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/deimas-crochet-cardi" target="_blank" rel="noopener noreferrer">deima's crochet
+                cardi</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card4" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="sophie.png" alt="yellow sophie scarf" />
+              <p>sophie scarf #2</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/sophie-scarf-2" target="_blank" rel="noopener noreferrer">Sophie scarf</a>
+            </div>
+          </div>
+        </div>
 
         <div id="card5" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="miromuetze.png" alt="brown and beige beanie with yellow eye design"/>
-      <p>beanie</p>
-    </div>
-    <div class="card-back">
-      <p>no pattern! freestyled this with a shitty knit pattern app</p>
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="miromuetze.png" alt="brown and beige beanie with yellow eye design" />
+              <p>beanie</p>
+            </div>
+            <div class="card-back">
+              <p>no pattern! freestyled this with a shitty knit pattern app</p>
+            </div>
+          </div>
         </div>
-  </div>
-</div>
-    
-         <div id="card6" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="stripedshirt.png" alt="orange and brown tshirt raglan knit" />
-      <p>striped shirt</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://youtu.be/r8Q775A93D8?si=tLTgKKuBSrKz40sL" target="_blank" rel="noopener noreferrer">Youtube</a>
-    </div>
-  </div>
-</div>
 
-      <div id="card7" class="card" data-category="knits">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="balaclava.png" alt="forest green balaclava with beige icord drawstring" />
-      <p>balaclava</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/luti-hood" target="_blank" rel="noopener noreferrer">Luti Hood</a>
-    </div>
-  </div>
-</div>
+        <div id="card6" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="stripedshirt.png" alt="orange and brown tshirt raglan knit" />
+              <p>striped shirt</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://youtu.be/r8Q775A93D8?si=tLTgKKuBSrKz40sL" target="_blank"
+                rel="noopener noreferrer">Youtube</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card7" class="card" data-category="knits">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="balaclava.png" alt="forest green balaclava with beige icord drawstring" />
+              <p>balaclava</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/luti-hood" target="_blank" rel="noopener noreferrer">Luti Hood</a>
+            </div>
+          </div>
+        </div>
 
         <div id="card8" class="card" data-category="crochet">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="tasche.png" alt="light and dark blue crochet bag" />
-      <p>blue bag</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/tibby-japanese-knot-bag" target="_blank" rel="noopener noreferrer">loosely inspired</a>
-    </div>
-  </div>
-</div>
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="tasche.png" alt="light and dark blue crochet bag" />
+              <p>blue bag</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/tibby-japanese-knot-bag" target="_blank" rel="noopener noreferrer">loosely
+                inspired</a>
+            </div>
+          </div>
+        </div>
 
-    <div id="card9" class="card" data-category="crochet">
-  <div class="card-inner">
-    <div class="card-front">
-     <img src="pooltank.png" alt="light and dark blue crochet top" />
-      <p>asymmetrical tank top</p>
-    </div>
-    <div class="card-back">
-      <p>Pattern</p>
-      <a href="https://ravel.me/pool-party-tank" target="_blank" rel="noopener noreferrer">pool party tank</a>
-    </div>
-  </div>
-</div>
-       </section>
+        <div id="card9" class="card" data-category="crochet">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="pooltank.png" alt="light and dark blue crochet top" />
+              <p>asymmetrical tank top</p>
+            </div>
+            <div class="card-back">
+              <p>Pattern</p>
+              <a href="https://ravel.me/pool-party-tank" target="_blank" rel="noopener noreferrer">pool party tank</a>
+            </div>
+          </div>
+        </div>
+    </section>
 
-      
-       <section>
-    <div class="yarngallery">
+
+    <section>
+      <div class="yarngallery">
         <section id="yarngallery">
           <h2>my yarns</h2>
-          
+
         </section>
+
       </div>
       <div class="yarngallery">
-      
-         <div id="card01" class="card" data-category="yarn">
-  <div class="card-inner">
-    <div class="card-front">
-      <img src="wollerosa.png" alt="pink ball of yarn" />
-    </div>
-    <div class="card-back">
-      <p>Lana Grossa</p>
-      <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank" rel="noopener noreferrer">Cool Wool Big in 1031</a>
-    </div>
-  </div>
-</div>
-      
+        
+         <div id="card00" class="card" data-category="yarn">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="wollreste.png" alt="bag of yarn" />
+            </div>
+            <div class="card-back">
+              <p>all my yarn scraps</p>
+              <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank"
+                rel="noopener noreferrer">Cool Wool Big in 1031</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card01" class="card" data-category="yarn">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="wollerosa.png" alt="pink ball of yarn" />
+            </div>
+            <div class="card-back">
+              <p>Lana Grossa</p>
+              <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank"
+                rel="noopener noreferrer">Cool Wool Big in 1031</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card02" class="card" data-category="yarn">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="wollehellgruen.png" alt="bright green ball of yarn" />
+            </div>
+            <div class="card-back">
+              <p>bozner wolle</p>
+              <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank"
+                rel="noopener noreferrer">Cool Wool Big in 1031</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="card03" class="card" data-category="yarn">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="wollegruen.png" alt="green ball of yarn" />
+            </div>
+            <div class="card-back">
+              <p>idk</p>
+              <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank"
+                rel="noopener noreferrer">Cool Wool Big in 1031</a>
+            </div>
+          </div>
+        </div>
+
+         <div id="card04" class="card" data-category="yarn">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="wollegraugruen.png" alt="dark green ball of yarn" />
+            </div>
+            <div class="card-back">
+              <p>idk</p>
+              <a href="https://www.lana-grossa.de/en/yarns/detail/cool-wool-big/641/" target="_blank"
+                rel="noopener noreferrer">Cool Wool Big in 1031</a>
+            </div>
+          </div>
+        </div>
+
+
+
 
       </div>
-</section>
-      </main>
+    </section>
+  </main>
 
-       <footer>
-      <div class="footstuff">
+  <footer>
+    <div class="footstuff">
       <p>Thank you for the attention. Hope you enjoy the rest of your day!</p>
       <p>©2026 Anna Lena Sandrini</p>
       <nav aria-label="Social links">
-    <ul>
-      <li><a href="https://www.instagram.com/annalena.2134" target="_blank" rel="noopener noreferrer">
-        <img src="instagram.svg" alt="Instagram" /></a></li>
-      <li><a href="https://www.facebook.com/profile.php?id=61594204162390&sk=about_details&locale=de_DE" target="_blank" rel="noopener noreferrer">
-        <img src="facebook.svg" alt="facebook" /></a></li>
-      <li><a href="https://www.linkedin.com/in/anna-lena-sandrini-9b5909166" target="_blank" rel="noopener noreferrer">
-        <img src="linkedin-svgrepo-com.svg" alt="linkedin" />
-      </a></li>
-      <li><a href="mailto:annalena.sandrini@gmail.com"><img src="gmail.svg" alt="Email me" /></a></li>
-    </ul>
-  </nav>
-  </div>
-  
-    </footer>
-       <script>
+        <ul>
+          <li><a href="https://www.instagram.com/annalena.2134" target="_blank" rel="noopener noreferrer">
+              <img src="instagram.svg" alt="Instagram" /></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61594204162390&sk=about_details&locale=de_DE"
+              target="_blank" rel="noopener noreferrer">
+              <img src="facebook.svg" alt="facebook" /></a></li>
+          <li><a href="https://www.linkedin.com/in/anna-lena-sandrini-9b5909166" target="_blank"
+              rel="noopener noreferrer">
+              <img src="linkedin-svgrepo-com.svg" alt="linkedin" />
+            </a></li>
+          <li><a href="mailto:annalena.sandrini@gmail.com"><img src="gmail.svg" alt="Email me" /></a></li>
+        </ul>
+      </nav>
+    </div>
 
-        const cards = document.querySelectorAll(".card");
+  </footer>
+  <script>
 
-        function filterItems(category) {
-          cards.forEach(function (card) {
-            if (category === "all" || category === card.dataset.category) {
-              card.style.display = "";
-            } else {
-              card.style.display = "none";
-            }
-          });
+    const cards = document.querySelectorAll(".card");
+
+    function filterItems(category) {
+      cards.forEach(function (card) {
+        if (category === "all" || category === card.dataset.category) {
+          card.style.display = "";
+        } else {
+          card.style.display = "none";
         }
+      });
+    }
 
-        cards.forEach(function (card) {
-  card.addEventListener("click", function (event) {
-    if (event.target.closest("a")) return;
-    card.classList.toggle("flipped");
-  });
-});
-       </script>
-  </body>
+    cards.forEach(function (card) {
+      card.addEventListener("click", function (event) {
+        if (event.target.closest("a")) return;
+        card.classList.toggle("flipped");
+      });
+    });
+  </script>
+</body>
+
 </html>

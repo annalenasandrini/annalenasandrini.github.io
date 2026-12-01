@@ -8,11 +8,11 @@
 }
 
 :root {
-  --bg: #3e7053;        /* page background */
-  --card: #214430;      /* section background */
-  --knit-card: #ffd6e0;   /* Vorderseite*/
-  --knit-card-back: #bebea2; /*Rückseite */
-  --text: #dacccc;
+  --bg: #f2f0eb;        /* page background */
+  --card: #f1e1b7;      /* section background */
+  --knit-card: #ffeccf;   /* Vorderseite*/
+  --knit-card-back: #ffd79a; /*Rückseite */
+  --text: #292424;
   --accent: #c7aae7;    /* links and highlights */
   
 }
@@ -63,13 +63,73 @@ nav ul{
   padding: 0;
 }  
 
+
+.hero {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--card);
+  border-radius: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  margin: 0;
+}
+
+.hero h2 {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: normal;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.hero p {
+  max-width: 40rem;
+}
+
+#websites ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.site-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  padding: 1rem;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  /* dunkle Schicht über dem Bild, damit der Titel lesbar bleibt */
+  background-blend-mode: multiply;
+  background-color: rgba(61, 61, 61, 0.425);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.site-button:hover {
+  transform: scale(1.03);
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
 .visuals {
 display: flex;
 flex-wrap: wrap;
 align-items: center;
 
 }
-
 
 
 section ul {
@@ -169,6 +229,24 @@ img {
   text-align: center;
 }
 
+.card-front p {
+  font-size: 1.2rem;
+  color: #12220a;
+  margin: 0.5rem 0 0;
+}
+
+/* Text auf der Rückseite */
+.card-back p {
+  font-size: 1rem;
+  color: #12220a;
+}
+
+/* Link auf der Rückseite */
+.card-back a {
+  font-size: 1.1rem;
+  color: #310c0c;
+}
+
 .gallery img {
   width: 100%;
   height: auto;
@@ -193,6 +271,7 @@ nav a img {
 
  font-family: "Micro 5 Charted", sans-serif;
   font-weight: 400;
+  font-size: xx-large;
 }
 
 .yarngallery {
