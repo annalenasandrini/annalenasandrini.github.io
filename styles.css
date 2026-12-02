@@ -58,17 +58,49 @@ header {
   gap: 1rem 2rem;
 }
 
+header nav a {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  color: var(--text);
+  text-decoration: none;
+  border: 2px solid var(--text);
+  border-radius: 999px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+header nav a[aria-current="page"] {
+  background: var(--text);
+  color: var(--bg);
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Georgia, serif;
+  font-family: "Redaction 35", Georgia, serif;
   font-size: 1.1rem;
   line-height: 1.6;
 }
 
+
 h1, h2, h3 {
   line-height: 1.2;
+}
+
+#websites h3,
+#visuals h3 {
+  display: inline-block;
+  padding: 0.4rem 1.2rem;
+  margin: 0 0 1rem;
+  border: 2px solid var(--text);
+  border-radius: 999px;
+  font-size: 1.3rem;
 }
 
 
