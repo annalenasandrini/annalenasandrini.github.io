@@ -1,11 +1,20 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Micro+5+Charted&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap'); 
 
+@import url('https://fonts.googleapis.com/css2?family=Redaction+35:ital,wght@0,400;0,700;1,400&display=swap');
+
 .micro-5-charted-regular {
   font-family: "Micro 5 Charted", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
+
+.redaction-35-regular {
+  font-family: "Redaction 35", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 :root {
   --bg: #f2f0eb;        /* page background */
@@ -17,10 +26,20 @@
   
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 header, main, footer {
   max-width: 1800px;
   margin: 0 auto;
   padding: 1rem;
+}
+
+main section {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  border-radius: 12px;
 }
 
 header {
@@ -63,6 +82,9 @@ nav ul{
   padding: 0;
 }  
 
+#about {
+  background: linear-gradient(142deg, #F1E1B7, #C7AAE7);
+}
 
 .hero {
   min-height: 70vh;
@@ -72,7 +94,6 @@ nav ul{
   justify-content: center;
   text-align: center;
   padding: 3rem 1.5rem;
-  background: var(--card);
   border-radius: 12px;
 }
 
@@ -93,8 +114,8 @@ nav ul{
 
 #websites ul {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
   margin: 1rem 0;
 }
 
@@ -108,6 +129,7 @@ nav ul{
   font-weight: bold;
   font-size: 1.2rem;
   color: #fff;
+  background-color: #c7aae7; 
   text-decoration: none;
   border-radius: 12px;
   background-size: cover;
@@ -123,14 +145,6 @@ nav ul{
   transform: scale(1.03);
   background-color: rgba(0, 0, 0, 0.2);
 }
-
-.visuals {
-display: flex;
-flex-wrap: wrap;
-align-items: center;
-
-}
-
 
 section ul {
   display: flex;
@@ -150,6 +164,14 @@ img {
   width: 400px;
 }
 
+.visuals {
+padding-left: 0.5rem;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+
+}
+
 .pictures {
   display: flex;
   gap: 1rem;
@@ -165,19 +187,13 @@ img {
   scroll-snap-align: start;
 }
 
-.gallery {
+.gallery, .yarngallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1.5rem;
   padding: 1rem;
 }
 
-.yarngallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
-  padding: 1rem;
-}
 
 .card {
   position: relative;
@@ -267,17 +283,11 @@ nav a img {
 }
 
 
-.projects {
+.projects, .yarngallery {
 
  font-family: "Micro 5 Charted", sans-serif;
   font-weight: 400;
   font-size: xx-large;
-}
-
-.yarngallery {
-
- font-family: "Micro 5 Charted", sans-serif;
-  font-weight: 400;
 }
 
 .footstuff {
